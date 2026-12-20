@@ -1,0 +1,14 @@
+name: Vidas
+version: '${project.version}'
+main: es.vidas.VidasPlugin
+api-version: '1.21'
+description: Sistema de 4 vidas con corazones en la barra de acción.
+commands:
+  vidas:
+    description: Gestiona las vidas de los jugadores.
+    usage: /vidas set <jugador> <cantidad>
+    permission: vidas.admin
+permissions:
+  vidas.admin:
+    description: Permite modificar las vidas de los jugadores.
+    default: op
